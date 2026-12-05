@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weezer Fan Page | Home</title>
+  <style>
+    :root{--blue:#1769aa;--navy:#092b4c;--ice:#eaf6ff;--pink:#ff6f91;--ink:#14283b}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--ice);color:var(--ink);line-height:1.6}
+    header{background:linear-gradient(135deg,#073763,#168bd2);color:white;padding:1rem 7vw 3rem}
+    nav{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+    .brand{font-weight:900;letter-spacing:.12em;font-size:1.3rem;color:white;text-decoration:none}
+    nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}nav a{color:white;font-weight:bold;text-decoration:none}nav a:hover{text-decoration:underline}
+    .hero{max-width:950px;margin:3rem auto 0;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+    h1{font-size:clamp(2.8rem,7vw,5.5rem);line-height:.95;margin:.2rem 0 1rem;letter-spacing:-.06em}
+    .hero p{font-size:1.15rem;max-width:36rem}.tag{color:#bdeaff;text-transform:uppercase;letter-spacing:.2em;font-weight:bold;font-size:.8rem}
+    .hero img{width:100%;max-width:390px;justify-self:center;filter:drop-shadow(0 16px 20px #001b3544)}
+    main{max-width:950px;margin:2.5rem auto;padding:0 1.3rem}.intro{background:white;border-radius:18px;padding:1.5rem 1.8rem;box-shadow:0 8px 25px #1234}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.3rem}.card{background:#fff;border-radius:16px;padding:1.3rem;border-top:5px solid var(--pink)}
+    .card a{color:var(--blue);font-weight:bold}footer{text-align:center;padding:2rem;color:#52718a}
+    @media(max-width:650px){.hero{grid-template-columns:1fr;text-align:center}.hero img{max-width:260px}.cards{grid-template-columns:1fr}nav{justify-content:center}}
+  </style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main navigation">
+    <a class="brand" href="index.html">WEEZER FAN PAGE</a>
+    <ul><li><a href="index.html">Home</a></li><li><a href="history.html">Band History</a></li><li><a href="songs.html">Top Songs</a></li></ul>
+  </nav>
+  <section class="hero">
+    <div><div class="tag">A fan-made tribute</div><h1>WEEZER</h1>
+      <p>Big hooks, unforgettable guitar riffs, and songs that make you want to sing along. Welcome to a little corner of the internet dedicated to Weezer.</p>
+    </div>
+    <img src="weezer-guitar.svg" alt="Original illustration of a blue electric guitar with music notes">
+  </section>
+</header>
+<main>
+  <section class="intro">
+    <h2>Why Weezer?</h2>
+    <p>Weezer have spent decades mixing alternative rock, power pop, and playful lyrics into a sound that is instantly recognizable. From the punchy energy of their early records to later experiments, the band has a song for almost every mood.</p>
+  </section>
+  <section class="cards" aria-label="Explore the site">
+    <article class="card"><h2>Get to know the band</h2><p>Follow the story from the band's formation in Los Angeles to their long-running career.</p><a href="history.html">Read the band history →</a></article>
+    <article class="card"><h2>Press play</h2><p>Check out a selection of Weezer's best-known and most-loved songs.</p><a href="songs.html">Explore the song list →</a></article>
+  </section>
+</main>
+<footer>Made by a Weezer fan · Unofficial fan website</footer>
+</body>
+</html>
